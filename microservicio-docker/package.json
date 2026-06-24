@@ -1,0 +1,12 @@
+{
+  "name": "microservicio-hello-docker",
+  "version": "1.0.0",
+  "description": "API REST simple con endpoint GET /hello, contenerizada con Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

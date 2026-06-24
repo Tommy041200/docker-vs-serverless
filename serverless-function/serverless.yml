@@ -1,0 +1,26 @@
+service: hello-serverless
+
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: nodejs20.x
+  region: us-east-1
+  stage: dev
+
+functions:
+  hello:
+    handler: handler.hello
+    events:
+      - http:
+          path: hello
+          method: get
+          cors: true
+
+# Para correr 100% en local sin AWS, instalar:
+#   npm install --save-dev serverless-offline
+# y agregar:
+# plugins:
+#   - serverless-offlineplugins:
+plugins:
+-   serverless-offline

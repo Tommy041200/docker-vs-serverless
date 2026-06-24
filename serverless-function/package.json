@@ -1,0 +1,13 @@
+{
+  "name": "hello-serverless",
+  "version": "1.0.0",
+  "description": "Función Serverless con endpoint GET /hello (AWS Lambda + API Gateway via Serverless Framework)",
+  "scripts": {
+    "deploy": "serverless deploy",
+    "offline": "serverless offline"
+  },
+  "devDependencies": {
+    "serverless": "^3.38.0",
+    "serverless-offline": "^13.10.1"
+  }
+}
